@@ -71,22 +71,22 @@
 
 > 📦 8.7 MB Used in GitHub's Storage 
  > 
-> 🏆 3,300 Contributions in the Year 2026
+> 🏆 3,339 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 41 Public Repositories 
  > 
-> 🔑 49 Private Repositories 
+> 🔑 50 Private Repositories 
  > 
 **I Mostly Code in TeX** 
 
 ```text
-TeX                      18 repos            ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
-Python                   12 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-Julia                    9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
-Linear Programming       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-BibTeX Style             2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+TeX                      18 repos            ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+Python                   12 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Julia                    9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Linear Programming       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+BibTeX Style             3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
 ```
 
 
@@ -96,7 +96,7 @@ BibTeX Style             2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/breezy-codes/breezy-codes/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 18:14:41 UTC
+ Last Updated on 27/12/2026 18:50:54 UTC
 <!--END_SECTION:waka-->
 
 
