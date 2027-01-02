@@ -67,6 +67,34 @@
 ---
 
 <!--START_SECTION:waka-->
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-81.21%20million%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 8.8 MB Used in GitHub's Storage 
+ > 
+> 🏆 41 Contributions in the Year 2027
+ > 
+> 💼 Opted to Hire
+ > 
+> 📜 42 Public Repositories 
+ > 
+> 🔑 51 Private Repositories 
+ > 
+**I Mostly Code in TeX** 
+
+```text
+TeX                      19 repos            ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Python                   12 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Julia                    9 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Linear Programming       4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+BibTeX Style             3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+```
+
+
+
+
+ Last Updated on 02/01/2027 00:52:56 UTC
 <!--END_SECTION:waka-->
 
 
